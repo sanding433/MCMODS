@@ -1,0 +1,76 @@
+{
+
+  "item.roguelikepvp.score_token": "Score Token",
+
+  "item.roguelikepvp.score_token.lore": "Submit at the deposit zone to score points for your team",
+
+  "itemGroup.roguelikepvp.roguelike_pvp": "Roguelike PVP",
+
+  "team.roguelikepvp.red": "Red Team",
+
+  "team.roguelikepvp.blue": "Blue Team",
+
+  "team.roguelikepvp.green": "Green Team",
+
+  "team.roguelikepvp.yellow": "Yellow Team",
+
+  "match.roguelikepvp.scoreboard_title": "Team Score",
+
+  "match.roguelikepvp.team_assigned": "You joined %s",
+
+  "match.roguelikepvp.started": "Match started! First team to reach %d points wins",
+
+  "match.roguelikepvp.win": "%s wins! Final score: %s",
+
+  "match.roguelikepvp.win_title": "%s wins!",
+
+  "command.roguelikepvp.help.header": "=== Roguelike PVP Commands ===",
+
+  "command.roguelikepvp.help.help": "/rl help - Show this help",
+
+  "command.roguelikepvp.help.version": "/rl version - Show mod version",
+
+  "command.roguelikepvp.help.start": "/rl start - Start match and assign teams",
+
+  "command.roguelikepvp.help.join": "/rl join - Enter the arena",
+
+  "command.roguelikepvp.help.leave": "/rl leave - Return to the lobby",
+
+  "command.roguelikepvp.help.give": "/rl give token [count] - Give score tokens (requires op)",
+
+  "command.roguelikepvp.help.debug_score": "/rl debug score <team> <amount> - Debug scoring (requires op)",
+  "command.roguelikepvp.help.score": "/rl score <team> <amount> - Same as above (requires op)",
+  "command.roguelikepvp.requires_op": "This command requires cheats enabled (Open to LAN: Allow Cheats) or op permissions",
+
+  "command.roguelikepvp.version": "Roguelike PVP v%s",
+
+  "command.roguelikepvp.player_only": "This command can only be used by a player",
+
+  "command.roguelikepvp.give.success": "Gave %d score token(s)",
+
+  "command.roguelikepvp.start.success": "Match started and teams assigned",
+
+  "command.roguelikepvp.start.failed": "Failed to start match",
+
+  "command.roguelikepvp.debug_score.not_active": "No active match — cannot add score",
+
+  "command.roguelikepvp.debug_score.invalid_team": "Invalid team. Use red, blue, green, yellow, or 1-4",
+
+  "command.roguelikepvp.debug_score.failed": "Failed to add score",
+
+  "command.roguelikepvp.debug_score.success": "%s +%d (now %d)",
+
+  "command.roguelikepvp.debug_score.match_ended": "Match has ended",
+
+  "command.roguelikepvp.join.success": "Teleported to the arena",
+
+  "command.roguelikepvp.join.denied": "The arena is closed. Wait for a match to start.",
+
+  "command.roguelikepvp.leave.success": "Returned to the lobby",
+
+  "command.roguelikepvp.leave.already": "You are already in the lobby",
+
+  "generator.roguelikepvp.flat": "Roguelike PVP Superflat"
+
+}
+
